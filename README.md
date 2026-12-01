@@ -13,7 +13,7 @@
 
 <sup>1</sup> Huazhong University of Science and Technology. <sup>2</sup> VIVO AI Lab.
 
-[![arxiv](https://img.shields.io/badge/ECCV'26-paper-orange)](https://arxiv.org/abs/2606.19195)  [![license](https://img.shields.io/badge/License-Apache_2.0-blue)](LICENSE)  [![Project](https://img.shields.io/badge/Project_Page-https://hustvl.github.io/Moebius-purple)](https://hustvl.github.io/Moebius)  [![HF Daily Rank](https://img.shields.io/badge/Hugging%20Face-No.%201%20Daily%20Ranking-ffbd00)](https://huggingface.co/papers/date/2026-06-19)  [![HF Weekly Rank](https://img.shields.io/badge/Hugging%20Face-No.%204%20Weekly%20Ranking-ffbd00)](https://huggingface.co/papers/week/2026-W25)
+[![arxiv](https://img.shields.io/badge/ECCV'26-paper-orange)](https://arxiv.org/abs/2606.19195)  [![license](https://img.shields.io/badge/License-Apache_2.0-blue)](LICENSE)  [![Project](https://img.shields.io/badge/Project_Page-https://hustvl.github.io/Moebius-purple)](https://hustvl.github.io/Moebius)  [![HF Daily Rank](https://img.shields.io/badge/Hugging%20Face-No.%201%20Daily%20Ranking-ffbd00?logo=huggingface)](https://huggingface.co/papers/date/2026-06-19)  [![HF Weekly Rank](https://img.shields.io/badge/Hugging%20Face-No.%204%20Weekly%20Ranking-ffbd00?logo=huggingface)](https://huggingface.co/papers/week/2026-W25)
 
 <br>
 
