@@ -316,6 +316,8 @@ class RemovalSDXLPipeline_BatchMode:
                 )
 
                 noisy_latents = self.noise_scheduler.step(noise_pred, t, noisy_latents, return_dict=False)[0]
+                # With the 1-D timestep, DDIMScheduler.step returns float32 latents; keep them in the model dtype
+                noisy_latents = noisy_latents.to(self.dtype)
                 noisy_latents_list.append(noisy_latents)
 
             if visualize:
