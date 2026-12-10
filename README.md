@@ -13,7 +13,7 @@
 
 <sup>1</sup> Huazhong University of Science and Technology. <sup>2</sup> VIVO AI Lab.
 
-[![arxiv](https://img.shields.io/badge/ECCV'26-paper-orange)](https://arxiv.org/abs/2606.19195)  [![license](https://img.shields.io/badge/License-Apache_2.0-blue)](LICENSE)  [![Project](https://img.shields.io/badge/Project_Page-https://hustvl.github.io/Moebius-purple)](https://hustvl.github.io/Moebius)  [![HF Daily Rank](https://img.shields.io/badge/Hugging%20Face-No.%201%20Daily%20Ranking-ffbd00?logo=huggingface)](https://huggingface.co/papers/date/2026-06-19)  [![HF Weekly Rank](https://img.shields.io/badge/Hugging%20Face-No.%204%20Weekly%20Ranking-ffbd00?logo=huggingface)](https://huggingface.co/papers/week/2026-W25)
+[![arxiv](https://img.shields.io/badge/ECCV'26-paper-orange)](https://arxiv.org/abs/2606.19195)  [![license](https://img.shields.io/badge/License-HUSTVL_1.0-blue)](LICENSE)  [![Project](https://img.shields.io/badge/Project_Page-https://hustvl.github.io/Moebius-purple)](https://hustvl.github.io/Moebius)  [![HF Daily Rank](https://img.shields.io/badge/Hugging%20Face-No.%201%20Daily%20Ranking-ffbd00?logo=huggingface)](https://huggingface.co/papers/date/2026-06-19)  [![HF Weekly Rank](https://img.shields.io/badge/Hugging%20Face-No.%204%20Weekly%20Ranking-ffbd00?logo=huggingface)](https://huggingface.co/papers/week/2026-W25)
 
 <br>
 
@@ -183,7 +183,7 @@ python -m infer.infer_moebius \
 ```
 
 ## 📄 License
-Both the code and the pretrained model weights of Moebius are released under the [Apache License 2.0](LICENSE), the same license used by the [Qwen](https://github.com/QwenLM/Qwen3) model family. Commercial use of the weights and the images produced with them is permitted.
+The project-owned code and covered model weights are distributed under the [HUSTVL License 1.0](LICENSE).
 
 ## 🧑‍🤝‍🧑 Acknowledgement
 We sincerely thank the authors of the following open-source repositories for their contributions to the community, which have greatly facilitated our research and development of Moebius: [Sana](https://github.com/NVlabs/Sana), [flash-linear-attention](https://github.com/fla-org/flash-linear-attention), [lambda-networks](https://github.com/lucidrains/lambda-networks), [timm](https://github.com/huggingface/pytorch-image-models), [Muon](https://github.com/KellerJordan/Muon), [diffusers](https://github.com/huggingface/diffusers).
