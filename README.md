@@ -65,6 +65,8 @@
 - **🚀 Task-Specific Specialist over Bloated Generalists**: Rather than blindly scaling up, Moebius answers a fundamental question: *<ins>Can a model be smarter, lighter, and faster when the task is explicitly defined?</ins>* It serves as a highly optimized specialist that liberates real-world image inpainting and AI object removal from parameter bloat.
 
 ## 🔥 News
+* **`December 17, 2026`:** 🎉 We’re excited to share that Moebius is now available on [CNAPS Studio](https://cnaps.ai/s/Y4xxPB6)! Try it online for free and pair it with SAM 3.1 to remove objects by name.
+
 * **`June 25, 2026`:** 🎉 We are excited to share that Moebius has achieved the [No. 4 weekly ranking](https://huggingface.co/papers/week/2026-W25) (4/105) on Hugging Face. Thank you all for your support!
 
 * **`June 19, 2026`:** 🎉 Moebius has achieved the [No. 1 daily ranking](https://huggingface.co/papers/date/2026-06-19) on Hugging Face!
